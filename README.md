@@ -42,7 +42,6 @@ pip install streamlit matplotlib
 ```bash 
 streamlit run app.py
 ```
-⚠️ Make sure your file is named app.py or replace with the correct filename.
 
 ## Example Chat
 ```bash
