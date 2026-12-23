@@ -40,7 +40,7 @@ pip install streamlit matplotlib
 ```
 ### 3. Run the App
 ```bash 
-streamlit run app.py
+streamlit run chatbot_app.py
 ```
 
 ## Example Chat
