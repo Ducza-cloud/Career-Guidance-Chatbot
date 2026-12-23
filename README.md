@@ -52,5 +52,5 @@ Bot: You might enjoy careers in Social Work, Teaching, Nursing, or Psychology
 ## License
 MIT License — free to use and modify.
 
-Createdby:
+Created by:
 ChatFusion
