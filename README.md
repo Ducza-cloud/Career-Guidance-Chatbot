@@ -31,8 +31,8 @@ An interactive AI-inspired chatbot built with **Streamlit** to help users discov
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/career-guidance-chatbot.git
-cd career-guidance-chatbot
+git clone https://github.com/Ducza-cloud/Career-Guidance-Chatbot.git
+cd Career-Guidance-Chatbot
 ```
 ### 2.  Install Dependencies
 ```bash
